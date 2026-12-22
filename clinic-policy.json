@@ -1,0 +1,11 @@
+{
+  "fictional": true,
+  "name": "Усмішка Плюс",
+  "district": "Оболонь, Київ",
+  "review_count": 25,
+  "negative_count": 6,
+  "management_contact": null,
+  "confirmed_patient_status": false,
+  "compensation": null,
+  "policy": "Не підтверджувати факт візиту, не розкривати даних чи деталей лікування; скарги передавати керівнику приватно; підозрілі записи лише на ручний перегляд."
+}

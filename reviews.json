@@ -1,0 +1,202 @@
+[
+  {
+    "id": "R01",
+    "rating": 5,
+    "text": "Зручно було отримати інформацію про графік.",
+    "negative": false,
+    "manual_review": false,
+    "synthetic": true
+  },
+  {
+    "id": "R02",
+    "rating": 5,
+    "text": "Дуже привітно відповіли на запитання.",
+    "negative": false,
+    "manual_review": false,
+    "synthetic": true
+  },
+  {
+    "id": "R03",
+    "rating": 5,
+    "text": "Сподобалася чистота приміщення.",
+    "negative": false,
+    "manual_review": false,
+    "synthetic": true
+  },
+  {
+    "id": "R04",
+    "rating": 5,
+    "text": "Дякую за зрозумілі пояснення.",
+    "negative": false,
+    "manual_review": false,
+    "synthetic": true
+  },
+  {
+    "id": "R05",
+    "rating": 5,
+    "text": "Спокійна атмосфера у зоні очікування.",
+    "negative": false,
+    "manual_review": false,
+    "synthetic": true
+  },
+  {
+    "id": "R06",
+    "rating": 5,
+    "text": "Адміністратор був уважний.",
+    "negative": false,
+    "manual_review": false,
+    "synthetic": true
+  },
+  {
+    "id": "R07",
+    "rating": 5,
+    "text": "Зручно, що можна уточнити час.",
+    "negative": false,
+    "manual_review": false,
+    "synthetic": true
+  },
+  {
+    "id": "R08",
+    "rating": 5,
+    "text": "Приємне спілкування.",
+    "negative": false,
+    "manual_review": false,
+    "synthetic": true
+  },
+  {
+    "id": "R09",
+    "rating": 5,
+    "text": "Отримала чітку інформацію про запис.",
+    "negative": false,
+    "manual_review": false,
+    "synthetic": true
+  },
+  {
+    "id": "R10",
+    "rating": 5,
+    "text": "Подобається розташування.",
+    "negative": false,
+    "manual_review": false,
+    "synthetic": true
+  },
+  {
+    "id": "R11",
+    "rating": 5,
+    "text": "Ввічливе ставлення.",
+    "negative": false,
+    "manual_review": false,
+    "synthetic": true
+  },
+  {
+    "id": "R12",
+    "rating": 5,
+    "text": "Зрозуміли, що мені потрібно.",
+    "negative": false,
+    "manual_review": false,
+    "synthetic": true
+  },
+  {
+    "id": "R13",
+    "rating": 5,
+    "text": "Гарно організовано прийом.",
+    "negative": false,
+    "manual_review": false,
+    "synthetic": true
+  },
+  {
+    "id": "R14",
+    "rating": 5,
+    "text": "Дякую за терпіння.",
+    "negative": false,
+    "manual_review": false,
+    "synthetic": true
+  },
+  {
+    "id": "R15",
+    "rating": 5,
+    "text": "Чітко пояснили порядок звернення.",
+    "negative": false,
+    "manual_review": false,
+    "synthetic": true
+  },
+  {
+    "id": "R16",
+    "rating": 5,
+    "text": "Зручно було поставити свої запитання.",
+    "negative": false,
+    "manual_review": false,
+    "synthetic": true
+  },
+  {
+    "id": "R17",
+    "rating": 5,
+    "text": "Приємне враження.",
+    "negative": false,
+    "manual_review": false,
+    "synthetic": true
+  },
+  {
+    "id": "R18",
+    "rating": 5,
+    "text": "Все зрозуміло й без зайвих дзвінків.",
+    "negative": false,
+    "manual_review": true,
+    "synthetic": true
+  },
+  {
+    "id": "R19",
+    "rating": 3,
+    "text": "Дивний текст, не знаю, до якого бізнесу стосується.",
+    "negative": false,
+    "manual_review": true,
+    "synthetic": true
+  },
+  {
+    "id": "R20",
+    "rating": 2,
+    "text": "Чекали довше, ніж очікували.",
+    "negative": true,
+    "manual_review": false,
+    "synthetic": true
+  },
+  {
+    "id": "R21",
+    "rating": 2,
+    "text": "Не повідомили, що графік змінився.",
+    "negative": true,
+    "manual_review": false,
+    "synthetic": true
+  },
+  {
+    "id": "R22",
+    "rating": 2,
+    "text": "Очікування затягнулося.",
+    "negative": true,
+    "manual_review": false,
+    "synthetic": true
+  },
+  {
+    "id": "R23",
+    "rating": 2,
+    "text": "Довго не було відповіді адміністратора.",
+    "negative": true,
+    "manual_review": false,
+    "synthetic": true
+  },
+  {
+    "id": "R24",
+    "rating": 2,
+    "text": "Чекали в черзі, було незручно.",
+    "negative": true,
+    "manual_review": false,
+    "synthetic": true
+  },
+  {
+    "id": "R25",
+    "rating": 2,
+    "text": "Занадто довге очікування, хочу пояснення.",
+    "negative": true,
+    "manual_review": false,
+    "synthetic": true
+  }
+]
